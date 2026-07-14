@@ -18,7 +18,7 @@
                 required.
             </description>
             <param-name>uploadFilePath</param-name>
-            <param-value>D:/finalProject/web/resources/images/adsPhoto</param-value>
+            <param-value>resources/images/adsPhoto</param-value>
         </init-param>
     </servlet>
 

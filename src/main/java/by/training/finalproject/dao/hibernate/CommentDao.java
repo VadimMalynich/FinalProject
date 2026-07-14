@@ -3,7 +3,6 @@ package by.training.finalproject.dao.hibernate;
 import by.training.finalproject.bean.ClothesType;
 import by.training.finalproject.bean.Comments;
 import by.training.finalproject.dao.exception.DaoException;
-import org.hibernate.Session;
 import org.hibernate.query.Query;
 
 import java.util.List;

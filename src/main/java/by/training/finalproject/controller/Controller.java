@@ -26,10 +26,11 @@ public class Controller extends HttpServlet {
     public void init() throws ServletException {
         // Configure uploadFilePath.
         String uploadFilePathParam = getServletConfig().getInitParameter("uploadFilePath");
-        if (uploadFilePathParam == null) {
+        String realPath = getServletContext().getRealPath(uploadFilePathParam);
+        if (realPath == null) {
             throw new ServletException("MyServlet 'uploadFilePath' is not configured.");
         }
-        uploadFilePath = new File(uploadFilePathParam);
+        uploadFilePath = new File(realPath);
         if (!uploadFilePath.exists()) {
             throw new ServletException("MyServlet 'uploadFilePath' does not exist.");
         }
